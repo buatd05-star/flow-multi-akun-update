@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "url": "https://raw.githubusercontent.com/buatd05-star/flow-multi-akun-update/main/Flow-Multi-Akun-v1-3-0.apk",
-  "notes": "Auto backup akun + backup terenkripsi, auto update, tombol Salin nama akun."
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "url": "https://raw.githubusercontent.com/buatd05-star/flow-multi-akun-update/main/Flow-Multi-Akun-v1-4-0.apk",
+  "notes": "13 fitur pilihan: cek status login+kredit otomatis semua akun, akun berikutnya, ingat halaman terakhir, catatan, bank prompt, sisa kredit otomatis+manual, riwayat project, download folder per akun, salin prompt, backup/restore, cari akun, shortcut layar utama, mode gelap+ukuran teks. Install timpa, sesi tidak hilang."
 }

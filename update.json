@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "url": "https://raw.githubusercontent.com/buatd05-star/flow-multi-akun-update/main/Flow-Multi-Akun-v1-4-0.apk",
-  "notes": "13 fitur pilihan: cek status login+kredit otomatis semua akun, akun berikutnya, ingat halaman terakhir, catatan, bank prompt, sisa kredit otomatis+manual, riwayat project, download folder per akun, salin prompt, backup/restore, cari akun, shortcut layar utama, mode gelap+ukuran teks. Install timpa, sesi tidak hilang."
+  "versionCode": 6,
+  "versionName": "1.4.1",
+  "url": "https://raw.githubusercontent.com/buatd05-star/flow-multi-akun-update/main/Flow-Multi-Akun-v1-4-1.apk",
+  "notes": "Tab YouTube Create dihapus, diganti satu tombol Buka YouTube Create di menu utama (ganti akun langsung di dalam aplikasinya). Daftar akun langsung Flow. Semua fitur v1.4.0 tetap. Install timpa, sesi login dan catatan tidak hilang."
 }

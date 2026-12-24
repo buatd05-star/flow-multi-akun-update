@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.0",
-  "url": "https://raw.githubusercontent.com/buatd05-star/flow-multi-akun-update/main/Flow-Multi-Akun-v1-5-0.apk",
-  "notes": "Anti-relog penuh bre: backup terenkripsi sekarang berisi SELURUH data WebView tiap akun (database Cookies termasuk HttpOnly, Local Storage, IndexedDB) + daftar akun/catatan. Set password backup sekali, sesudah itu auto backup penuh jalan saat aplikasi dibuka, ada perubahan akun, dan sebelum update. Restore mengembalikan sesi persis lalu aplikasi restart. Install timpa, sesi login + catatan tidak hilang."
+  "versionCode": 8,
+  "versionName": "1.6.0",
+  "url": "https://raw.githubusercontent.com/buatd05-star/flow-multi-akun-update/main/Flow-Multi-Akun-v1-6-0.apk",
+  "notes": "Batch 2 bre: backup sesi terjadwal + cek keutuhan, pulihkan 1 akun saja, snapshot sebelum update + pulihkan 1 tap, deteksi relog + peringatan, urutkan akun pintar, pengingat kredit reset, template prompt variabel {subjek}, nama file download otomatis akun-tanggal-jam, sinkron HP-Desktop lewat flow-sinkron.json (tanpa cookie/sesi). Install timpa, sesi login + catatan tidak hilang."
 }

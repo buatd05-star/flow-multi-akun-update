@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6.0",
-  "url": "https://raw.githubusercontent.com/buatd05-star/flow-multi-akun-update/main/Flow-Multi-Akun-v1-6-0.apk",
-  "notes": "Batch 2 bre: backup sesi terjadwal + cek keutuhan, pulihkan 1 akun saja, snapshot sebelum update + pulihkan 1 tap, deteksi relog + peringatan, urutkan akun pintar, pengingat kredit reset, template prompt variabel {subjek}, nama file download otomatis akun-tanggal-jam, sinkron HP-Desktop lewat flow-sinkron.json (tanpa cookie/sesi). Install timpa, sesi login + catatan tidak hilang."
+  "versionCode": 9,
+  "versionName": "1.7.0",
+  "url": "https://raw.githubusercontent.com/buatd05-star/flow-multi-akun-update/main/Flow-Multi-Akun-v1-7-0.apk",
+  "notes": "Fitur otomatis: cek kredit berkala, notif reset, urut+sembunyikan kredit habis, backup terjadwal, restore 1 tap, jaga sesi, ingat+isi prompt, download rapi, bersih cache aman, sinkron folder bersama."
 }
